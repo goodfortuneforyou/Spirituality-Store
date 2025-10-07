@@ -1,5 +1,6 @@
 import React from "react";
 
+
 const SpiritCard = ({ spirit }) => (
   <div className=" w-60 lg:w-72 xl:w-80 h-52 lg:h-56 xl:h-64 shadow-xl dark:bg-slate-700 border-2 border-purple-500  rounded-xl">
     <div className="bg-gray-200 dark:bg-slate-600 h-44  xl:h-52 flex justify-center pt-2 pb-1 rounded-xl shadow-md">
